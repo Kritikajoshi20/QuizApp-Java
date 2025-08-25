@@ -1,0 +1,16 @@
+What is the largest ocean in the world?|Atlantic Ocean|Indian Ocean|Pacific Ocean|Arctic Ocean|3
+Which gas do plants absorb from the atmosphere during photosynthesis?|Oxygen|Carbon Dioxide|Nitrogen|Helium|2
+In which country is the Great Wall located?|Japan|China|India|Korea|2
+Which is the fastest land animal?|Cheetah|Horse|Lion|Tiger|1
+How many continents are there in the world?|5|6|7|8|3
+What is the currency of Japan?|Dollar|Yen|Euro|Pound|2
+Which is the smallest planet in our solar system?|Mercury|Mars|Venus|Pluto|1
+Which festival is known as the Festival of Lights in India?|Holi|Eid|Diwali|Christmas|3
+Who was the first man to walk on the Moon?|Buzz Aldrin|Neil Armstrong|Yuri Gagarin|Michael Collins|2
+Which organ in the human body purifies blood?|Heart|Lungs|Kidney|Liver|3
+What is the national animal of Nepal?|Cow|Tiger|Snow Leopard|Yak|1
+How many players are there in a cricket team?|9|10|11|12|3
+Which country is famous for the Eiffel Tower?|Italy|Spain|France|Germany|3
+Which is the tallest mountain in the world?|K2|Mount Everest|Kangchenjunga|Makalu|2
+What is the boiling point of water at sea level in Celsius?|90|95|100|105|3
+
